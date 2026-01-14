@@ -1,0 +1,5 @@
+{
+  "name": "LMA Edge - Loan Boarding Engine",
+  "description": "AI-powered discrepancy engine to reduce loan boarding time from 70 minutes to 5 minutes.",
+  "requestFramePermissions": []
+}
